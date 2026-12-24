@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Chris Buonocore | Builder & Engineering Lead",
     description: "Engineering lead building automated workflows and AI systems.",
-    creator: "@chrisbcore",
+    creator: "@cbmaker",
   },
 };
 
@@ -91,7 +91,7 @@ export default function RootLayout({
               sameAs: [
                 "https://github.com/cbonoz",
                 "https://www.linkedin.com/in/chrisbuonocore/",
-                "https://x.com/chrisbcore",
+                "https://x.com/cbmaker",
               ],
               jobTitle: "Engineering Lead",
               knowsAbout: [

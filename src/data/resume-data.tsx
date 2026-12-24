@@ -27,7 +27,7 @@ export const RESUME_DATA = {
       },
       {
         name: "X",
-        url: "https://x.com/chrisbcore",
+        url: "https://x.com/cbmaker",
         icon: XIcon,
       },
     ],
